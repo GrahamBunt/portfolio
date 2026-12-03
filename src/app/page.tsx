@@ -253,7 +253,7 @@ export default function Home() {
               In pursuit of
             </span>{" "}
             <span className="home-hero-line home-hero-line-bottom">
-              shipping great work.
+              shipping products customers love.
             </span>
           </h1>
           <figure
