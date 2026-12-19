@@ -1,12 +1,21 @@
 import type { Metadata } from "next";
+import { Instrument_Serif } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
+
+const instrumentSerif = Instrument_Serif({
+  weight: "400",
+  style: ["normal", "italic"],
+  subsets: ["latin"],
+  variable: "--font-instrument-serif",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://grahambunt.com"),
   title: "Graham Bunt — Product Designer",
   description:
-    "Graham Bunt is a product designer making sense of complex systems, shaping product direction, and bringing ideas to life through design and code.",
+    "Graham Bunt is a product designer based on the Jersey Shore.",
   alternates: {
     canonical: "/",
   },
@@ -21,7 +30,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Graham Bunt — Product Designer",
     description:
-      "Graham Bunt is a product designer making sense of complex systems, shaping product direction, and bringing ideas to life through design and code.",
+      "Graham Bunt is a product designer based on the Jersey Shore.",
     url: "https://grahambunt.com",
     siteName: "Graham Bunt",
     images: [
@@ -38,7 +47,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Graham Bunt — Product Designer",
     description:
-      "Graham Bunt is a product designer making sense of complex systems, shaping product direction, and bringing ideas to life through design and code.",
+      "Graham Bunt is a product designer based on the Jersey Shore.",
     images: ["/home-hero-portrait.jpg"],
   },
 };
@@ -50,7 +59,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className="font-sans-preview antialiased">
+      <body className={`${instrumentSerif.variable} font-sans-preview antialiased`}>
         {children}
         <Analytics />
       </body>
