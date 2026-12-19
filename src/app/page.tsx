@@ -31,7 +31,7 @@ export default function Home() {
   return (
     <main className={styles.page}>
       <h1 ref={headingRef} className={styles.heading}>
-        <span className={styles.line}>Graham Bunt is a Product Designer</span>{" "}
+        <span className={styles.line}>Graham Bunt is a <em>Product Designer</em></span>{" "}
         <span className={styles.line}>based on the Jersey Shore.</span>
       </h1>
     </main>
