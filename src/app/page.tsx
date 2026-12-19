@@ -31,7 +31,8 @@ export default function Home() {
   return (
     <main className={styles.page}>
       <h1 ref={headingRef} className={styles.heading}>
-        Graham Bunt is a product designer based on the Jersey Shore.
+        <span className={styles.line}>Graham Bunt is a Product Designer</span>{" "}
+        <span className={styles.line}>based on the Jersey Shore.</span>
       </h1>
     </main>
   );

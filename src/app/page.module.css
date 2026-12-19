@@ -47,6 +47,10 @@
 }
 
 @media (min-width: 768px) {
+  .line {
+    display: block;
+  }
+
   .page {
     padding: 64px 48px;
   }
