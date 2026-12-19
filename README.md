@@ -1,29 +1,3 @@
-## Portfolio versions
-
-The homepage is the minimalist introduction. The existing About page, case studies,
-components, and assets remain in the repository and at their original URLs.
-
-The complete site before this change is saved in the Git tag
-`portfolio-before-minimal-2026-12-19` (commit `4130d033`). This tag is a source-code
-snapshot, not a separate live website.
-
-To restore the previous homepage on a new branch from the latest `main`:
-
-```bash
-git fetch origin --tags
-git switch -c restore-full-portfolio origin/main
-git restore --source=portfolio-before-minimal-2026-12-19 -- src/app/page.tsx src/app/layout.tsx
-git add src/app/page.tsx src/app/layout.tsx
-git commit -m "Restore full portfolio homepage"
-git push -u origin restore-full-portfolio
-```
-
-Open and merge a pull request into `main` to publish the restored homepage through
-the existing Vercel integration. The unused `page.module.css` can then be removed.
-The tag also preserves all other files for recovering the exact earlier site.
-
----
-
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
